@@ -1,0 +1,190 @@
+/* ===== Page basics ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  margin: 0;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  background-color: #1f3b57;
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.portrait {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+}
+
+h1 {
+  margin: 10px 0 0;
+}
+
+.tagline {
+  margin: 0;
+  color: #c9d6e3;
+}
+
+/* ===== Section buttons ===== */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 20px;
+  background-color: #e3eaf1;
+}
+
+nav .tab {
+  background-color: #fff;
+  color: #1f3b57;
+  border: 2px solid #1f3b57;
+  font-size: 1em;
+}
+
+nav .tab:hover {
+  background-color: #d6e4f0;
+}
+
+nav .tab.active {
+  background-color: #1f3b57;
+  color: #fff;
+}
+
+/* Sections hidden by script.js until their button is clicked */
+section.hidden {
+  display: none;
+}
+
+/* The tab buttons already name these sections, so hide their headings */
+#education h2,
+#experience h2,
+#interests h2,
+#courses h2 {
+  display: none;
+}
+
+/* ===== Sections ===== */
+section {
+  background-color: #fff;
+  margin: 20px 0;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #1f3b57;
+  border-bottom: 2px solid #1f3b57;
+  padding-bottom: 5px;
+}
+
+.detail {
+  color: #555;
+  font-size: 0.95em;
+}
+
+/* ===== Course table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  font-weight: bold;
+  background-color: #1f3b57;
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eef2f6;
+}
+
+tbody tr:hover {
+  background-color: #d6e4f0;
+}
+
+.total {
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+button {
+  background-color: #1f3b57;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2e5980;
+}
+
+/* ===== Dark mode (toggled by script.js) ===== */
+body.dark {
+  background-color: #1b1e22;
+  color: #e4e4e4;
+}
+
+body.dark section {
+  background-color: #2a2f35;
+}
+
+body.dark h2 {
+  color: #9cc3e6;
+  border-bottom-color: #9cc3e6;
+}
+
+body.dark nav {
+  background-color: #23272c;
+}
+
+body.dark nav .tab {
+  background-color: #2a2f35;
+  color: #9cc3e6;
+  border-color: #9cc3e6;
+}
+
+body.dark nav .tab.active {
+  background-color: #9cc3e6;
+  color: #1b1e22;
+}
+
+body.dark .detail {
+  color: #b5b5b5;
+}
+
+body.dark tbody tr:nth-child(even) {
+  background-color: #333940;
+}
+
+body.dark tbody tr:hover {
+  background-color: #3d4a57;
+}
